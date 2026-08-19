@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BERTO</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #222;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(70px, 15vw, 180px);
+            letter-spacing: 15px;
+            font-weight: 900;
+        }
+
+        .hero p {
+            color: #888;
+            font-size: 18px;
+            margin-top: 20px;
+            letter-spacing: 5px;
+        }
+
+        .buttons {
+            margin-top: 45px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 8px;
+            border: 1px solid #444;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: white;
+            color: black;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #444;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">BERTO</div>
+
+        <div>
+            <a href="index.html">ACASĂ</a>
+            <a href="muzica.html">MUZICĂ</a>
+            <a href="versuri.html">VERSURI</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>BERTO</h1>
+
+        <p>RAPPER • ARTIST • ROMÂNIA</p>
+
+        <div class="buttons">
+            <a class="button" href="muzica.html">ASCULTĂ</a>
+            <a class="button" href="versuri.html">VEZI VERSURILE</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 BERTO
+    </footer>
+
+</body>
+</html>
+
